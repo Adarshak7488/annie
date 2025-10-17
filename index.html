@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 3-Year Journey — Aakanksha & Adarsh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #ff4d88;
+            --secondary: #ff7ab6;
+            --accent: #ffb6c1;
+            --dark: #0f1724;
+            --light: #f8fafc;
+            --glass: rgba(255, 255, 255, 0.08);
+            --gradient: linear-gradient(135deg, #ff4d88, #ff7ab6, #ffb6c1);
+            --gradient-dark: linear-gradient(135deg, #0f1724, #1e293b, #334155);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--gradient-dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .romantic-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .bg-heart {
+            position: absolute;
+            background: var(--accent);
+            opacity: 0.03;
+            border-radius: 50%;
+            animation: float-bg 20s infinite linear;
+        }
+
+        @keyframes float-bg {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.03;
+            }
+            50% {
+                opacity: 0.08;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0.03;
+            }
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Landing Section */
+        .hero {
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(255, 77, 136, 0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .hero-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 3rem 2rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.5s ease;
+        }
+
+        .hero-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .hero-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+        }
+
+        .couple-names {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: #e2e8f0;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(255, 77, 136, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 25px rgba(255, 77, 136, 0.4);
+        }
+
+        .btn:active {
+            transform: translateY(1px);
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn:hover::after {
+            left: 100%;
+        }
+
+        /* Film-Style Timeline Section */
+        .timeline {
+            padding: 2rem 0;
+            position: relative;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        .film-container {
+            position: relative;
+            width: 100%;
+            height: 80vh;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .film-scene {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .film-scene.active {
+            opacity: 1;
+        }
+
+        .scene-image-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .scene-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .scene-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 0, 0, 0.4) 0%,
+                rgba(0, 0, 0, 0.2) 20%,
+                transparent 50%,
+                rgba(0, 0, 0, 0.2) 80%,
+                rgba(0, 0, 0, 0.5) 100%
+            );
+            z-index: 2;
+        }
+
+        .scene-content {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            max-width: 800px;
+            padding: 2rem;
+            background: rgba(15, 23, 36, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            margin: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .scene-date {
+            display: inline-block;
+            background: var(--gradient);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 1rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .scene-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .scene-description {
+            font-size: 1.3rem;
+            line-height: 1.6;
+            color: #e2e8f0;
+            margin-bottom: 1.5rem;
+        }
+
+        .film-controls {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 1rem;
+            z-index: 10;
+        }
+
+        .film-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .film-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .film-dot.active {
+            background: var(--primary);
+            transform: scale(1.3);
+        }
+
+        .progress-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            height: 4px;
+            background: var(--gradient);
+            width: 0%;
+            transition: width 0.3s ease;
+            z-index: 10;
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .video-container {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .video-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            outline: none;
+        }
+
+        .video-description {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            color: #e2e8f0;
+        }
+
+        /* Quiz Section */
+        .quiz {
+            padding: 4rem 2rem;
+        }
+
+        .quiz-container {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quiz-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .quiz-question {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .question-text {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .option {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .option:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .option.selected {
+            background: rgba(255, 77, 136, 0.2);
+            border-color: var(--primary);
+            box-shadow: 0 5px 15px rgba(255, 77, 136, 0.2);
+        }
+
+        .option.correct {
+            background: rgba(34, 197, 94, 0.2);
+            border-color: rgb(34, 197, 94);
+        }
+
+        .option.wrong {
+            background: rgba(239, 68, 68, 0.2);
+            border-color: rgb(239, 68, 68);
+        }
+
+        .quiz-actions {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 77, 136, 0.1);
+        }
+
+        /* Final Section */
+        .final {
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(255, 77, 136, 0.15) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .final-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 4rem 3rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .final-title {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+
+        .final-message {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            color: #e2e8f0;
+            font-style: italic;
+        }
+
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: var(--accent);
+            margin-top: 2rem;
+        }
+
+        .music-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        /* Floating Hearts */
+        .floating-hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--gradient);
+            transform: rotate(45deg);
+            opacity: 0.7;
+            animation: float 8s linear infinite;
+        }
+
+        .heart::before, .heart::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: inherit;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -10px;
+            left: 0;
+        }
+
+        .heart::after {
+            top: 0;
+            left: -10px;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(45deg) scale(0.5);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-100px) rotate(45deg) scale(1);
+                opacity: 0;
+            }
+        }
+
+        /* Navigation */
+        .nav-dots {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 100;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dot.active {
+            background: var(--primary);
+            transform: scale(1.3);
+        }
+
+        /* Hide sections initially */
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: flex;
+        }
+
+        /* Music Player */
+        .music-player {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 100;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .music-info {
+            font-size: 0.9rem;
+            color: var(--light);
+        }
+
+        .music-control {
+            background: transparent;
+            border: none;
+            color: var(--light);
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .music-control:hover {
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .couple-names {
+                font-size: 2.5rem;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-card, .final-card, .quiz-container, .video-container {
+                padding: 2rem 1.5rem;
+            }
+            
+            .film-container {
+                height: 70vh;
+            }
+            
+            .scene-title {
+                font-size: 2rem;
+            }
+            
+            .scene-description {
+                font-size: 1.1rem;
+            }
+            
+            .options {
+                grid-template-columns: 1fr;
+            }
+            
+            .video-title {
+                font-size: 2rem;
+            }
+            
+            .music-player {
+                bottom: 10px;
+                left: 10px;
+                padding: 8px 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            section {
+                padding: 1rem;
+            }
+            
+            .couple-names {
+                font-size: 2rem;
+            }
+            
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 12px 24px;
+                font-size: 1rem;
+            }
+            
+            .film-container {
+                height: 60vh;
+            }
+            
+            .scene-content {
+                padding: 1.5rem;
+                margin: 1rem;
+            }
+            
+            .scene-title {
+                font-size: 1.8rem;
+            }
+            
+            .quiz-actions, .music-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .video-container {
+                padding: 1.5rem;
+            }
+            
+            .music-player {
+                bottom: 5px;
+                left: 5px;
+                padding: 6px 12px;
+            }
+            
+            .music-info {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="romantic-bg" id="romanticBg"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <!-- Music Player -->
+    <div class="music-player">
+        <button class="music-control" id="playPauseBtn">
+            <i class="fas fa-play"></i>
+        </button>
+        <div class="music-info">Tu Hi Mera - Playing</div>
+        <button class="music-control" id="volumeBtn">
+            <i class="fas fa-volume-up"></i>
+        </button>
+    </div>
+    
+    <!-- Navigation Dots -->
+    <div class="nav-dots">
+        <div class="dot active" data-section="hero"></div>
+        <div class="dot" data-section="timeline"></div>
+        <div class="dot" data-section="video"></div>
+        <div class="dot" data-section="quiz"></div>
+        <div class="dot" data-section="final"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="section active" id="hero">
+        <div class="container">
+            <div class="hero-card">
+                <h1 class="couple-names">Aakanksha & Adarsh</h1>
+                <h2 class="hero-title">Our Beautiful 3-Year Journey</h2>
+                <p class="hero-subtitle">Hii baby you know what every moment with you has been a blessing. This is our story, a collection of memories that I'll cherish forever. Let's take a walk down memory lane, my love.</p>
+                <button class="btn" id="startJourney">
+                    Begin Our Love Story <i class="fas fa-heart" style="margin-left: 8px;"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Film-Style Timeline Section -->
+    <section class="section" id="timeline">
+        <div class="container">
+            <div class="film-container" id="filmContainer">
+                <div class="progress-bar" id="progressBar"></div>
+                <!-- Film scenes will be added here dynamically -->
+            </div>
+            <div class="film-controls">
+                <button class="btn btn-outline" id="prevScene">
+                    <i class="fas fa-chevron-left" style="margin-right: 8px;"></i> Previous
+                </button>
+                <button class="btn btn-outline" id="nextScene">
+                    Next <i class="fas fa-chevron-right" style="margin-left: 8px;"></i>
+                </button>
+            </div>
+            <div class="film-nav" id="filmNav">
+                <!-- Navigation dots will be added here dynamically -->
+            </div>
+           
+            <div style="text-align: center; margin-top: 3rem;">
+                <button class="btn" id="toVideo">
+                    Continue to Our Video <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="section" id="video">
+        <div class="container">
+            <div class="video-container">
+                <h2 class="video-title">Our Special Moments Together</h2>
+                <div class="video-wrapper">
+                    <video controls poster="">
+                        <source src="vid.mp4" type="video/mp4">
+                        
+                    </video>
+                </div>
+                <p class="video-description">You know it right that I'm good into editing videos may be meri videos itni khaas nhgi h but efforts khaas h baby i hope you liked it and relieve our beautiful memories.</p>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button class="btn" id="toQuiz">
+                        Continue to Our Quiz <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="section" id="quiz">
+        <div class="container">
+            <div class="quiz-container">
+                <h2 class="quiz-title">How Well Do You Know Us? <i class="fas fa-heart" style="color: #ff4d88;"></i></h2>
+                <div id="quizContent">
+                    <!-- Quiz questions will be added here dynamically -->
+                </div>
+                <div class="quiz-actions">
+                    <button class="btn" id="submitQuiz">Submit Answers</button>
+                    <button class="btn btn-outline" id="skipQuiz">Skip Quiz</button>
+                </div>
+                <div id="quizResult" style="margin-top: 2rem; text-align: center; font-weight: 600;"></div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <button class="btn" id="toFinal">
+                        Continue to Final Message <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Section -->
+    <section class="section" id="final">
+        <div class="container">
+            <div class="final-card">
+                <h2 class="final-title">To My Dearest Aakanksha</h2>
+                <p class="final-message" id="finalMessage">
+                    Huh so its been 3 years i never thought koi mere sath 3 saal tik jaayega as usual i am very replacabale in everyone's life but you didn't replace me , I'm so happy iss saal hmare jhagre bht hue h but mai tmse pyar hmare jhagre se v jyada krta hu baby tbhi har baar wapas aa jaata hu whatever let's not be sentimental here so baby i want to say I miss you a lot baby I really miss you a lot mujhe to kuch smjh nhi aa rha ky bolu aur ky nhi but yeah the only thing i can say right now is that i love you the most and i mean it 
+                    I hope you liked this coz mere paas kuch aur option hi nhi h tmhe gift dene ka tmhare classmate ko contact krunga to tm daantogi mere paas ab ek yhi chij bacha krne ko sayad itna khaas nhi h but please manage krr lo jb v hm apni anniversary sath manayenge i bet it will be your best moment
+                    
+                    will you be my wife in future ,baby?
+                </p>
+                <p class="signature">With all my love, Your bebo</p>
+                <div class="music-controls">
+                    <button class="btn btn-outline" id="replayJourney">
+                        <i class="fas fa-redo" style="margin-right: 8px;"></i> Relive Our Story
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden Audio for Tu Hi Mera -->
+    <audio id="tuHiMeraAudio" loop>
+        <source src="Tu Hi Mera - Jannat 2 320Kbps.mp3" type="audio/mpeg">
+        <!-- Replace with actual Tu Hi Mera instrumental audio URL -->
+    </audio>
+
+    <script>
+        // Configuration
+        const CONFIG = {
+            gfName: "Aakanksha",
+            yourName: "Adarsh",
+            yearsTogether: 3
+        };
+
+        // Film-style timeline data
+        const filmScenes = [
+            {
+                title: "The Beginning of Everything",
+                date: "16 June 2022",
+                description: "That magical day when our paths first crossed. I still remember how you smiled that time and i was thinking line maar rhi lgta hai but as everyone say you never know .",
+                image: "9.jpg"
+            },
+            {
+                title: "Our First Date",
+                date: "2 July 2022",
+                description: "cold Coffee and sandwich yadd h baby baarish me bheeg gye the appn anjaane me hmari date ban gyi thi tmne to story v lagayi thi someone krke sayad ",
+                image: "5.jpg"
+            },
+            {
+                title: "The First Hug",
+                date: "September 2021",
+                description: "hug to sayad hmne isse pehle v kiya tha but it was the 1st time i guess we hugged properly and tmhari mummy bka phn aaya tha and mai tmhe tang krne k liye tmhe kiss krr rha tha maza aa gya tha uss din mere hatho se tmhari smell aa rhi thi huhu.",
+                image: "4.jpg"
+            },
+            {
+                title: "Our First Adventure",
+                date: "21 August 2022",
+                description: " the 1st time we went out wo v itni dur and kitna adventorous tha sb kuch kitne maze kiye the hmne and i still remember mai tmhe auto me kaise pakar k baitha tha kitna special feel ho rha tha thanku baby for these memories.",
+                image: "6.jpg"
+            },
+            {
+                title: "Pure Happiness",
+                date: "June 2022",
+                description: "ab iss din ki ky baat krru hehe tmhe to sb yadd hi h but we were so happy.",
+                image: "3.jpg"
+            },
+            {
+                title: "Our Beautiful Present",
+                date: "Today & Forever",
+                description: "Every day with you is a new chapter in our beautiful love story. I look forward to writing many more pages with you ye sb gyan to sb dete h but i really look forward with you.",
+                image: "8.jpg"
+            }
+        ];
+
+        // Quiz data
+        const quizData = [
+            {
+                question: "What's my favourite food?",
+                options: ["Chole bhature", "Aloo k parothe", "pav bhaji", "Maggie"],
+                correct: 1
+            },
+            {
+                question: "What's my favorite thing about you?",
+                options: ["Your smile", "Your kindness", "Your intelligence", " haa jo tm soch rhi wo"],
+                correct: 3
+            },
+            {
+                question: "how much you love me?",
+                options: ["200%", "1000%", "0%", "100%"],
+                correct: 2
+            },
+            {
+                question: "what's my favourite cartoon?",
+                options: ["Doraemon", "sinchan", "you", "lolodile"],
+                correct: 3
+            }
+        ];
+
+        let currentScene = 0;
+        let autoPlayInterval;
+        let isMusicPlaying = false;
+
+        // Create background hearts
+        function createBackgroundHearts() {
+            const bgContainer = document.getElementById('romanticBg');
+            for (let i = 0; i < 20; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'bg-heart';
+                const size = Math.random() * 100 + 50;
+                heart.style.width = `${size}px`;
+                heart.style.height = `${size}px`;
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.animationDelay = `${Math.random() * 20}s`;
+                heart.style.animationDuration = `${15 + Math.random() * 20}s`;
+                bgContainer.appendChild(heart);
+            }
+        }
+
+        // Create floating hearts
+        function createFloatingHearts() {
+            const container = document.getElementById('floatingHearts');
+            for (let i = 0; i < 15; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.style.left = `${Math.random() * 100}%`;
+                heart.style.animationDelay = `${Math.random() * 8}s`;
+                container.appendChild(heart);
+            }
+        }
+
+        // Create film-style timeline
+        function createFilmTimeline() {
+            const filmContainer = document.getElementById('filmContainer');
+            const filmNav = document.getElementById('filmNav');
+            
+            filmScenes.forEach((scene, index) => {
+                // Create scene
+                const sceneElement = document.createElement('div');
+                sceneElement.className = `film-scene ${index === 0 ? 'active' : ''}`;
+                sceneElement.innerHTML = `
+                    <div class="scene-image-container">
+                        <img src="${scene.image}" alt="${scene.title}" class="scene-image" onerror="this.src='https://images.unsplash.com/photo-1516487106395-f3d756d1d1e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'">
+                    </div>
+                    <div class="scene-overlay"></div>
+                    <div class="scene-content">
+                        <div class="scene-date">${scene.date}</div>
+                        <h2 class="scene-title">${scene.title}</h2>
+                        <p class="scene-description">${scene.description}</p>
+                    </div>
+                `;
+                filmContainer.appendChild(sceneElement);
+                
+                // Create navigation dot
+                const navDot = document.createElement('div');
+                navDot.className = `film-dot ${index === 0 ? 'active' : ''}`;
+                navDot.setAttribute('data-scene', index);
+                navDot.addEventListener('click', () => showScene(index));
+                filmNav.appendChild(navDot);
+            });
+            
+            updateProgressBar();
+        }
+
+        // Show specific scene
+        function showScene(index) {
+            // Validate index
+            if (index < 0) index = 0;
+            if (index >= filmScenes.length) index = filmScenes.length - 1;
+            
+            // Update current scene
+            currentScene = index;
+            
+            // Update scenes visibility
+            document.querySelectorAll('.film-scene').forEach((scene, i) => {
+                scene.classList.toggle('active', i === index);
+            });
+            
+            // Update navigation dots
+            document.querySelectorAll('.film-dot').forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+            });
+            
+            // Update progress bar
+            updateProgressBar();
+            
+            // Reset autoplay
+            resetAutoPlay();
+        }
+
+        // Update progress bar
+        function updateProgressBar() {
+            const progress = ((currentScene + 1) / filmScenes.length) * 100;
+            document.getElementById('progressBar').style.width = `${progress}%`;
+        }
+
+        // Auto-play scenes
+        function startAutoPlay() {
+            autoPlayInterval = setInterval(() => {
+                let nextScene = currentScene + 1;
+                if (nextScene >= filmScenes.length) nextScene = 0;
+                showScene(nextScene);
+            }, 5000); // Change scene every 5 seconds
+        }
+
+        // Reset autoplay timer
+        function resetAutoPlay() {
+            clearInterval(autoPlayInterval);
+            startAutoPlay();
+        }
+
+        // Populate quiz with questions
+        function populateQuiz() {
+            const quizContent = document.getElementById('quizContent');
+            
+            quizData.forEach((item, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = 'quiz-question';
+                questionDiv.innerHTML = `
+                    <div class="question-text">${index + 1}. ${item.question}</div>
+                    <div class="options">
+                        ${item.options.map((option, optIndex) => `
+                            <div class="option" data-question="${index}" data-option="${optIndex}">
+                                ${option}
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                quizContent.appendChild(questionDiv);
+            });
+        }
+
+        // Setup all event listeners
+        function setupEventListeners() {
+            // Start journey button
+            document.getElementById('startJourney').addEventListener('click', function() {
+                showSection('timeline');
+                startAutoPlay();
+            });
+
+            // Navigation dots
+            document.querySelectorAll('.dot').forEach(dot => {
+                dot.addEventListener('click', function() {
+                    const section = this.getAttribute('data-section');
+                    showSection(section);
+                });
+            });
+
+            // Film navigation
+            document.getElementById('prevScene').addEventListener('click', function() {
+                showScene(currentScene - 1);
+            });
+
+            document.getElementById('nextScene').addEventListener('click', function() {
+                showScene(currentScene + 1);
+            });
+
+            // To video button
+            document.getElementById('toVideo').addEventListener('click', function() {
+                showSection('video');
+                clearInterval(autoPlayInterval);
+            });
+
+            // To quiz button
+            document.getElementById('toQuiz').addEventListener('click', function() {
+                showSection('quiz');
+            });
+
+            // To final button
+            document.getElementById('toFinal').addEventListener('click', function() {
+                showSection('final');
+            });
+
+            // Quiz option selection
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('option')) {
+                    const questionIndex = e.target.getAttribute('data-question');
+                    const optionIndex = e.target.getAttribute('data-option');
+                    
+                    // Remove selected class from all options in this question
+                    const questionDiv = e.target.closest('.quiz-question');
+                    questionDiv.querySelectorAll('.option').forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    
+                    // Add selected class to clicked option
+                    e.target.classList.add('selected');
+                }
+            });
+
+            // Submit quiz
+            document.getElementById('submitQuiz').addEventListener('click', function() {
+                let score = 0;
+                const results = [];
+                
+                quizData.forEach((question, qIndex) => {
+                    const selectedOption = document.querySelector(`.option.selected[data-question="${qIndex}"]`);
+                    
+                    if (selectedOption) {
+                        const selectedIndex = parseInt(selectedOption.getAttribute('data-option'));
+                        
+                        if (selectedIndex === question.correct) {
+                            score++;
+                            selectedOption.classList.add('correct');
+                        } else {
+                            selectedOption.classList.add('wrong');
+                            // Highlight correct answer
+                            document.querySelector(`.option[data-question="${qIndex}"][data-option="${question.correct}"]`).classList.add('correct');
+                        }
+                    }
+                });
+                
+                const resultDiv = document.getElementById('quizResult');
+                let message = '';
+                
+                if (score === quizData.length) {
+                    message = `Perfect! ${score}/${quizData.length} - You know our love story perfectly! ❤️`;
+                } else if (score >= quizData.length / 2) {
+                    message = `Great job! ${score}/${quizData.length} - You remember our special moments well! 💕`;
+                } else {
+                    message = `Nice try! ${score}/${quizData.length} - We'll create more beautiful memories to remember! 😊`;
+                }
+                
+                resultDiv.innerHTML = message;
+            });
+
+            // Skip quiz
+            document.getElementById('skipQuiz').addEventListener('click', function() {
+                showSection('final');
+            });
+
+            // Music controls
+            const audio = document.getElementById('tuHiMeraAudio');
+            const playPauseBtn = document.getElementById('playPauseBtn');
+            const volumeBtn = document.getElementById('volumeBtn');
+            
+            // Auto-play music when page loads
+            window.addEventListener('click', function initAudio() {
+                if (!isMusicPlaying) {
+                    audio.play().catch(e => {
+                        console.log("Audio play failed:", e);
+                    });
+                    isMusicPlaying = true;
+                    playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                    window.removeEventListener('click', initAudio);
+                }
+            });
+            
+            playPauseBtn.addEventListener('click', function() {
+                if (isMusicPlaying) {
+                    audio.pause();
+                    playPauseBtn.innerHTML = '<i class="fas fa-play"></i>';
+                } else {
+                    audio.play();
+                    playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                }
+                isMusicPlaying = !isMusicPlaying;
+            });
+            
+            let isMuted = false;
+            volumeBtn.addEventListener('click', function() {
+                if (isMuted) {
+                    audio.volume = 1;
+                    volumeBtn.innerHTML = '<i class="fas fa-volume-up"></i>';
+                } else {
+                    audio.volume = 0;
+                    volumeBtn.innerHTML = '<i class="fas fa-volume-mute"></i>';
+                }
+                isMuted = !isMuted;
+            });
+
+            // Replay journey
+            document.getElementById('replayJourney').addEventListener('click', function() {
+                showSection('hero');
+                // Reset quiz
+                document.querySelectorAll('.option').forEach(opt => {
+                    opt.classList.remove('selected', 'correct', 'wrong');
+                });
+                document.getElementById('quizResult').innerHTML = '';
+                // Reset film to first scene
+                showScene(0);
+                // Continue playing music
+                if (!isMusicPlaying) {
+                    audio.play();
+                    isMusicPlaying = true;
+                    playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>';
+                }
+            });
+        }
+
+        // Show specific section
+        function showSection(sectionId) {
+            // Hide all sections
+            document.querySelectorAll('.section').forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show target section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Update navigation dots
+            document.querySelectorAll('.dot').forEach(dot => {
+                dot.classList.remove('active');
+                if (dot.getAttribute('data-section') === sectionId) {
+                    dot.classList.add('active');
+                }
+            });
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Initialize the application
+        function init() {
+            // Set page title and personalize content
+            document.title = `Our ${CONFIG.yearsTogether}-Year Journey - ${CONFIG.gfName} & ${CONFIG.yourName}`;
+            document.querySelector('.couple-names').textContent = `${CONFIG.gfName} & ${CONFIG.yourName}`;
+            
+            createBackgroundHearts();
+            createFloatingHearts();
+            createFilmTimeline();
+            populateQuiz();
+            setupEventListeners();
+        }
+
+        // Initialize the application when DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
